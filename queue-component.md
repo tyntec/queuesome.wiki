@@ -18,14 +18,18 @@ returns list of `qid, ticket number`
 
 returns current ticket number, size, average time per ticket
 
-### create_queue(name, description)
+### createQueue(name, description)
 
 returns success
 
-### delete_queue(name)
+### deleteQueue(name)
 
 returns success
 
 ### getAllQueues()
 
 returns list of queues
+
+### getQueue(qid)
+
+returns list of tickets
