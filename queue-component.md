@@ -17,3 +17,11 @@ returns list of `qid, ticket number`
 ### status(qid)
 
 returns current ticket number, size, average time per ticket
+
+### create_queue(name, description)
+
+returns success
+
+### delete_queue(name)
+
+returns success
