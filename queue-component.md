@@ -25,3 +25,7 @@ returns success
 ### delete_queue(name)
 
 returns success
+
+### getAllQueues()
+
+returns list of queues
