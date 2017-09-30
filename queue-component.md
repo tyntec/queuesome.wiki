@@ -32,4 +32,4 @@ returns list of queues
 
 ### getQueue(qid)
 
-returns list of tickets
+returns QueueEntity
