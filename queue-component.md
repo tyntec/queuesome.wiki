@@ -28,7 +28,7 @@ returns success
 
 ### getAllQueues()
 
-returns list of queues
+returns list of QueueEntities
 
 ### getQueue(qid)
 
